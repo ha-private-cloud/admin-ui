@@ -35,7 +35,7 @@ variable "ingress_hostname" {
 }
 
 variable "ingress_enabled" {
-  description = "Whether to create a LAN Ingress for this instance. Disable for prd - it's reached only via the Cloudflare Tunnel, and an Ingress would collide with the dev instance's hostname."
+  description = "Whether to create a LAN Ingress for this instance."
   type        = bool
   default     = true
 }
